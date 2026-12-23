@@ -1,0 +1,22 @@
+/* Shared layout for the storefront and account pages. */
+:root {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #27231f;
+  background: #f7f7f8;
+  --mall-accent: #ce500d;
+  --mall-border: #e9e6e2;
+  --mall-width: 1220px;
+}
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+#app { min-height: 100vh; }
+.mall-width { width: min(var(--mall-width), 92%); margin-inline: auto; }
+.homePage { display: flex; max-width: 1600px; margin: 0 auto; background: white; }
+.homePage > :last-child { flex: 1; min-width: 0; overflow-x: auto; }
+.homePage .el-menu-vertical-demo { margin-block: 20px; }
+@media (max-width: 700px) {
+  .homePage { flex-direction: column; }
+  .homePage > :last-child { width: 100%; }
+  .homePage .el-menu-vertical-demo { margin-block: 0; }
+}
